@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Alpinito",
+    "description": "Queso tipo petit suisse creado por la empresa colombiana Alpina.",
+    "price": 3000,
+    "category": "Comida",
+    "stock": 10,
+    "date": "2026-01-31"
+  },
+  {
+    "name": "Chocorramo",
+    "description": "Ponqué (bizcocho) rectangular cubierto de chocolate.",
+    "price": 2500,
+    "category": "Comida",
+    "stock": 5,
+    "date": "2025-12-31",
+    "id": 2
+  }
+]
